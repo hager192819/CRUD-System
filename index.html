@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main>
+        <div class="container text-white py-5 w-75 mx-auto">
+            <h1 class="text-center py-4">CRUDs</h1>
+
+
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <input id="titleInput" type="text" placeholder="title">
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <input id="priceInput" type="text" placeholder="price">
+                </div>
+            </div>
+
+
+            <div class="row mb-4" id="countInputDiv">
+                <div class="col-md-12">
+                    <input type="text" placeholder="count" id="countInput">
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <input list="category" type="text" placeholder="category" id="categoryInput">
+
+                    <datalist id="category">
+                        <option value="tv"/>
+                        <option value="mobile"/>
+                        <option value="electronic"/>
+                    </datalist>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <button class="btn btn-primary w-100" onclick="addProduct()" id="addBtn">Add Product</button>
+                    <button class="btn btn-success w-100" onclick="updateProductBtn(updatedProduct)" id="updateBtn">Update Product</button>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <input type="text" placeholder="search" id="searchInput" onkeyup="searchProduct(this.value)">
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <button class="btn btn-danger w-100" id="deleteAllBtn" onclick="deleteAllProducts()">Delete all </button>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-md-12">
+                    <table class="table table-dark text-center  ">
+                        <thead class="text-uppercase">
+                            <tr>
+                                <th>ID</th>
+                                <th>Title</th>
+                                <th>Price</th>
+                                <th>Category</th>
+                                <th>actions</th>
+
+                            </tr>
+                        </thead>
+                        <tbody id="productsTableBody">
+                            <!-- Products will be inserted here -->
+
+                        </tbody>
+
+                    </table>
+                </div>
+
+
+
+            </div>
+    </main>
+
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

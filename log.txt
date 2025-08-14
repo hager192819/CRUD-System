@@ -1,0 +1,38 @@
+2025-08-13 23:04:14.443 +03:00 [INF] This only goes file...
+2025-08-13 23:04:14.853 +03:00 [INF] Foo
+2025-08-13 23:04:17.671 +03:00 [DBG] Finding descriptors for initialize
+2025-08-13 23:04:17.817 +03:00 [DBG] Queueing "Serial":initialize:0 request for processing
+2025-08-13 23:04:17.837 +03:00 [DBG] Starting: Processing request initialize 0
+2025-08-13 23:04:17.838 +03:00 [DBG] Starting: Routing Request (0) initialize
+2025-08-13 23:04:17.841 +03:00 [VRB] Converting params for Request (0) initialize to OmniSharp.Extensions.LanguageServer.Protocol.Models.InternalInitializeParams
+2025-08-13 23:04:17.842 +03:00 [VRB] Converting params for Notification initialize to OmniSharp.Extensions.LanguageServer.Protocol.Models.InternalInitializeParams
+2025-08-13 23:04:18.445 +03:00 [VRB] Response value was OmniSharp.Extensions.LanguageServer.Protocol.Models.InitializeResult
+2025-08-13 23:04:18.457 +03:00 [DBG] Finished: Routing Request (0) initialize in 618ms
+2025-08-13 23:04:18.457 +03:00 [DBG] Finished: Processing request initialize 0 in 620ms
+2025-08-13 23:04:18.575 +03:00 [DBG] Finding descriptors for initialized
+2025-08-13 23:04:18.578 +03:00 [DBG] Queueing "Serial":initialized request for processing
+2025-08-13 23:04:18.584 +03:00 [DBG] Starting: Processing notification initialized
+2025-08-13 23:04:18.585 +03:00 [DBG] Starting: Routing Notification initialized
+2025-08-13 23:04:18.586 +03:00 [VRB] Converting params for Notification initialized to OmniSharp.Extensions.LanguageServer.Protocol.Models.InitializedParams
+2025-08-13 23:04:18.621 +03:00 [WRN] No ConfigurationItems have been defined, configuration won't surface any configuration from the client!
+2025-08-13 23:04:18.624 +03:00 [DBG] Finished: Routing Notification initialized in 37ms
+2025-08-13 23:04:18.624 +03:00 [DBG] Finished: Processing notification initialized in 39ms
+2025-08-14 07:05:05.637 +03:00 [INF] This only goes file...
+2025-08-14 07:05:06.099 +03:00 [INF] Foo
+2025-08-14 07:05:06.153 +03:00 [DBG] Finding descriptors for initialize
+2025-08-14 07:05:06.358 +03:00 [DBG] Queueing "Serial":initialize:0 request for processing
+2025-08-14 07:05:06.391 +03:00 [DBG] Starting: Processing request initialize 0
+2025-08-14 07:05:06.392 +03:00 [DBG] Starting: Routing Request (0) initialize
+2025-08-14 07:05:06.398 +03:00 [VRB] Converting params for Request (0) initialize to OmniSharp.Extensions.LanguageServer.Protocol.Models.InternalInitializeParams
+2025-08-14 07:05:06.401 +03:00 [VRB] Converting params for Notification initialize to OmniSharp.Extensions.LanguageServer.Protocol.Models.InternalInitializeParams
+2025-08-14 07:05:07.225 +03:00 [VRB] Response value was OmniSharp.Extensions.LanguageServer.Protocol.Models.InitializeResult
+2025-08-14 07:05:07.240 +03:00 [DBG] Finished: Routing Request (0) initialize in 847ms
+2025-08-14 07:05:07.242 +03:00 [DBG] Finished: Processing request initialize 0 in 850ms
+2025-08-14 07:05:08.449 +03:00 [DBG] Finding descriptors for initialized
+2025-08-14 07:05:08.454 +03:00 [DBG] Queueing "Serial":initialized request for processing
+2025-08-14 07:05:08.465 +03:00 [DBG] Starting: Processing notification initialized
+2025-08-14 07:05:08.467 +03:00 [DBG] Starting: Routing Notification initialized
+2025-08-14 07:05:08.467 +03:00 [VRB] Converting params for Notification initialized to OmniSharp.Extensions.LanguageServer.Protocol.Models.InitializedParams
+2025-08-14 07:05:08.519 +03:00 [WRN] No ConfigurationItems have been defined, configuration won't surface any configuration from the client!
+2025-08-14 07:05:08.610 +03:00 [DBG] Finished: Routing Notification initialized in 142ms
+2025-08-14 07:05:08.611 +03:00 [DBG] Finished: Processing notification initialized in 144ms

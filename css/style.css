@@ -1,0 +1,19 @@
+body,table,tbody,tfoot {
+    background-color: #222222 ;
+}
+input{
+    background-color: #111111;
+    width: 100%;
+    border-radius: 5px ;
+    border: none;
+    padding: 5px 10px;
+    color: #ffffff;
+}
+input:focus{
+    outline: none;
+    background-color: #333333;
+    color: #ffffff;
+}
+#updateBtn{
+    display: none;
+}
